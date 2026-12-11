@@ -20,6 +20,15 @@ Technical-Reference Notes
         |  
         ├──────── Microsoft Power BI/
         |                   ├── 
+        |
+        ├──────── Core Python/
+        |                   ├── 01 Python Fundamentals
+        |                   ├── 02 Collections/
+        |                   |           ├── 01 String & Slicing
+        |                   |           ├── 02 List
+        |                   |           ├── 03 Tuple
+        |                   |           ├── 04 Set
+        |                   |           ├── 05 Dictionary
         |                   
 ```
 
